@@ -115,6 +115,18 @@ h2{font-size:clamp(1.7rem,5vw,2.4rem);color:var(--pink);text-align:center}
 .sub{text-align:center;max-width:620px;margin:0 auto 22px}
 nav{position:sticky;top:0;z-index:20;background:#fffdf6ee;backdrop-filter:blur(6px);display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:8px;border-bottom:3px dashed var(--yellow)}
 nav a{text-decoration:none;color:var(--ink);font-weight:700;padding:6px 12px;border-radius:99px}
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>English Adventures with Teacher Kietz</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#fff8e8;--pink:#ff4f9a;--blue:#19b8e8;--yellow:#ffd23f;--green:#4cc35a;--ink:#3b2a4a;--card:#fffdf6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--ink);background-color:#fff;background-image:linear-gradient(transparent 27px,#a9cdf0 27px,#a9cdf0 29px,transparent 29px);background-size:100% 29px;background-attachment:local;line-height:1.5}
+h1,h2,h3{font-family:"Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif;margin:.2em 0}
+h2{font-size:clamp(1.7rem,5vw,2.4rem);color:var(--pink);text-align:center}
+.sub{text-align:center;max-width:620px;margin:0 auto 22px}
+nav{position:sticky;top:0;z-index:20;background:#fffdf6ee;backdrop-filter:blur(6px);display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:8px;border-bottom:3px dashed var(--yellow)}
+nav a{text-decoration:none;color:var(--ink);font-weight:700;padding:6px 12px;border-radius:99px}
 nav a:hover{background:var(--yellow);transform:rotate(-3deg)}
 section{max-width:1040px;margin:0 auto;padding:40px 16px}
 .hero{text-align:center;padding-top:22px}
@@ -178,8 +190,18 @@ section>h2{display:table;margin:0 auto 10px}
 .q::after{content:attr(data-d);position:absolute;right:-12px;top:-18px;font-size:1.7rem;transform:rotate(14deg)}
 html,body{overflow-x:hidden}
 @media(max-width:640px){.q,.q.l,.q.r{margin-left:24px;margin-right:24px}.q::after{right:-6px}}
+.cbn{max-width:760px;margin:auto;text-align:center}
+.pal{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:12px;background:#fffffff2;border-radius:18px;padding:8px}
+.pc{width:58px;height:62px;border:4px solid #fff;border-radius:16px;cursor:pointer;color:#fff;font:inherit;box-shadow:0 4px 0 #0003;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;text-shadow:0 1px 2px #0006;touch-action:manipulation}
+.pc b{font-size:1.5rem}.pc small{font-size:.75rem;margin-top:2px}
+.pc.on{outline:4px solid var(--ink);transform:scale(1.1)}.pc.fin{opacity:.35}
+.cwrap{position:relative;width:100%;max-width:720px;margin:auto;aspect-ratio:1;background:#fff;border:5px solid #fff;border-radius:22px;box-shadow:0 8px 24px #0002;overflow:hidden}
+.cwrap canvas,.cwrap img{position:absolute;inset:0;width:100%;height:100%}
+#clines,#ccol{pointer-events:none}#cnum{touch-action:manipulation;cursor:pointer}
+.cwrap.no{animation:shk .35s}@keyframes shk{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.cmsg{background:#fffffff2;border-radius:14px;display:table;margin:12px auto;padding:4px 14px;font-weight:700}
 </style></head><body>
-<nav><a href="#hero">Home</a><a href="#hello">Watch</a><a href="#letters">Play</a><a href="#classes">Classes</a><a href="#shop">Shop</a><a href="#watch">Videos</a><a href="#book">Book</a><a href="#about">About</a></nav>
+<nav><a href="#hero">Home</a><a href="#hello">Watch</a><a href="#letters">Play</a><a href="#colour">Colour</a><a href="#classes">Classes</a><a href="#shop">Shop</a><a href="#watch">Videos</a><a href="#book">Book</a><a href="#about">About</a></nav>
 
 <section class="hero" id="hero" data-say="Hi hi hi! I'm Tuk-Tuk! Click a letter and see what happens!">
 <h1>English <span>Adventures</span></h1>
@@ -203,6 +225,16 @@ html,body{overflow-x:hidden}
 </section>
 <div class="q l" data-d="🤫">Knight, knife, knee: the K is just being shy.</div>
 
+<section id="colour" data-say="Colour by numbers! Pick a number, then tap the matching shape. I will cheer when you finish!">
+<h2>Colour with Tuk-Tuk</h2>
+<p class="sub">Tap a colour number, then tap a shape with the same number. Colour in Ali Alligator's sunny swamp!</p>
+<div class="cbn">
+<div class="pal" id="cpal" role="group" aria-label="Colour numbers"></div>
+<div class="cwrap" id="cwrap"><canvas id="ccol" width="720" height="720"></canvas><img id="clines" alt="Colouring page: Ali Alligator in a sunny swamp with palm trees, a plane and friends"><canvas id="cnum" width="720" height="720"></canvas></div>
+<p class="cmsg" id="cmsg">Pick a colour number to start.</p>
+<p><button class="btn blue" id="creset" type="button">Start again</button></p>
+</div>
+</section>
 <section id="classes" data-say="Live classes on Zoom! I join every lesson. Mostly. Okay, sometimes.">
 <h2>Live classes on Zoom</h2>
 <p class="sub">Friendly, play-based lessons with real British English. Small groups or one-to-one.</p>
@@ -281,7 +313,7 @@ html,body{overflow-x:hidden}
 <p>© English Adventures · Teacher Kietz</p></footer>
 
 <div id="tuk"><img data-img="tuktuk" alt="Tuk-Tuk the puppet. Tap me!"><div id="bubble">Hi! I'm Tuk-Tuk. Tap me!</div></div>
-<script src="a0.js"></script><script src="a1.js"></script><script src="a2.js"></script><script src="a3.js"></script><script src="a4.js"></script><script>const LETTERS=[{"letter": "A", "character": "Ali Alligator", "animal": "alligator", "sound": "/a/", "sound_word": "apple", "picture_words": ["apple", "alligator", "ant", "anchor", "astronaut", "ambulance"]}, {"letter": "B", "character": "Bianca Bear", "animal": "bear", "sound": "/b/", "sound_word": "bat", "picture_words": ["bat", "banana", "bed", "bee", "book", "bird"]}, {"letter": "C", "character": "Casey Cat", "animal": "cat", "sound": "/k/", "sound_word": "cat", "picture_words": ["crab", "cow", "cat", "car", "caterpillar", "cupcake"]}, {"letter": "D", "character": "Danny Donkey", "animal": "donkey", "sound": "/d/", "sound_word": "dog", "picture_words": ["dog", "dinosaur", "donut", "dress", "door", "doll"]}, {"letter": "E", "character": "Ellie Elephant", "animal": "elephant", "sound": "/e/", "sound_word": "egg", "picture_words": ["egg", "elephant", "elevator", "elf", "envelope", "elbow"]}, {"letter": "F", "character": "Freddy Fish", "animal": "fish", "sound": "/f/", "sound_word": "fish", "picture_words": ["fish", "frog", "fork", "feather", "flower", "firefighter"]}, {"letter": "G", "character": "Ginny Gazelle", "animal": "gazelle", "sound": "/g/", "sound_word": "goat", "picture_words": ["grapes", "goat", "girl", "goose", "gloves", "glasses"]}, {"letter": "H", "character": "Hilda Hippo", "animal": "hippo", "sound": "/h/", "sound_word": "hat", "picture_words": ["heart", "horse", "hat", "hands", "hamburger", "house"]}, {"letter": "I", "character": "Izzie Iguana", "animal": "iguana", "sound": "/i/", "sound_word": "igloo", "picture_words": ["igloo", "ink", "insect", "iguana", "instrument", "invitation"]}, {"letter": "J", "character": "Johnny Jackal", "animal": "jackal", "sound": "/j/", "sound_word": "jam", "picture_words": ["jam", "jacket", "jar", "jump", "jeans", "jellyfish"]}, {"letter": "K", "character": "Krissy the Kangaroo", "animal": "kangaroo", "sound": "/k/", "sound_word": "kite", "picture_words": ["koala", "king", "kite", "keys", "kangaroo", "kitten"]}, {"letter": "L", "character": "Lucky the Lion", "animal": "lion", "sound": "/l/", "sound_word": "lion", "picture_words": ["lemon", "lamb", "lion", "leaf", "lizard", "ladder"]}, {"letter": "M", "character": "Maya the Monkey", "animal": "monkey", "sound": "/m/", "sound_word": "moon", "picture_words": ["mug", "moon", "mouse", "monkey", "map", "mail"]}, {"letter": "N", "character": "Neville Newt", "animal": "newt", "sound": "/n/", "sound_word": "nest", "picture_words": ["nest", "necklace", "noodles", "nose", "narwhal", "notes"]}, {"letter": "O", "character": "Omnia Owl", "animal": "owl", "sound": "/o/", "sound_word": "octopus", "picture_words": ["October", "octopus", "octagon", "ostrich", "otter", "ox"]}, {"letter": "P", "character": "Peter Panda", "animal": "panda", "sound": "/p/", "sound_word": "pig", "picture_words": ["pig", "popcorn", "paint", "penguin", "pizza", "pumpkin"]}, {"letter": "Q", "character": "Quincy Quail", "animal": "quail", "sound": "/kw/", "sound_word": "queen", "picture_words": ["queen", "quiet", "quail", "question", "quilt", "quarter"]}, {"letter": "R", "character": "Ricky Rhino", "animal": "rhino", "sound": "/r/", "sound_word": "rabbit", "picture_words": ["rainbow", "rabbit", "rocket", "rose", "robot", "ring"]}, {"letter": "S", "character": "Suzie Snake", "animal": "snake", "sound": "/s/", "sound_word": "sock", "picture_words": ["sock", "sandwich", "superhero", "star", "snail", "strawberry"]}, {"letter": "T", "character": "Trixie Tiger", "animal": "tiger", "sound": "/t/", "sound_word": "tiger", "picture_words": ["train", "tree", "tiger", "truck", "table", "turtle"]}, {"letter": "U", "character": "Uggy the Unicorn", "animal": "unicorn", "sound": "/u/", "sound_word": "umbrella", "picture_words": ["under", "unwrap", "underwear", "unzip", "umbrella", "up"]}, {"letter": "V", "character": "Vicky Vulture", "animal": "vulture", "sound": "/v/", "sound_word": "van", "picture_words": ["vegetables", "volcano", "violin", "van", "vacuum", "vine"]}, {"letter": "W", "character": "Wally Walrus", "animal": "walrus", "sound": "/w/", "sound_word": "worm", "picture_words": ["whale", "watermelon", "walrus", "window", "worm", "watch"]}, {"letter": "X", "character": "Xena X-ray Fish", "animal": "X-ray fish", "sound": "/ks/", "sound_word": "fox", "picture_words": ["fox", "box", "ox", "axe", "six", "x-ray"]}, {"letter": "Y", "character": "Yasmine Yak", "animal": "yak", "sound": "/y/", "sound_word": "yak", "picture_words": ["yak", "young", "yogurt", "yolk", "yoyo", "yacht"]}, {"letter": "Z", "character": "Zoombie Zebra", "animal": "zebra", "sound": "/z/", "sound_word": "zebra", "picture_words": ["zigzag", "zero", "zip", "zebra", "zoo", "zookeeper"]}];document.querySelectorAll("[data-img]").forEach(e=>e.src=IMG[e.dataset.img]);</script>
+<script src="a0.js"></script><script src="a1.js"></script><script src="a2.js"></script><script src="a3.js"></script><script src="a4.js"></script><script src="a5.js"></script><script>const LETTERS=[{"letter": "A", "character": "Ali Alligator", "animal": "alligator", "sound": "/a/", "sound_word": "apple", "picture_words": ["apple", "alligator", "ant", "anchor", "astronaut", "ambulance"]}, {"letter": "B", "character": "Bianca Bear", "animal": "bear", "sound": "/b/", "sound_word": "bat", "picture_words": ["bat", "banana", "bed", "bee", "book", "bird"]}, {"letter": "C", "character": "Casey Cat", "animal": "cat", "sound": "/k/", "sound_word": "cat", "picture_words": ["crab", "cow", "cat", "car", "caterpillar", "cupcake"]}, {"letter": "D", "character": "Danny Donkey", "animal": "donkey", "sound": "/d/", "sound_word": "dog", "picture_words": ["dog", "dinosaur", "donut", "dress", "door", "doll"]}, {"letter": "E", "character": "Ellie Elephant", "animal": "elephant", "sound": "/e/", "sound_word": "egg", "picture_words": ["egg", "elephant", "elevator", "elf", "envelope", "elbow"]}, {"letter": "F", "character": "Freddy Fish", "animal": "fish", "sound": "/f/", "sound_word": "fish", "picture_words": ["fish", "frog", "fork", "feather", "flower", "firefighter"]}, {"letter": "G", "character": "Ginny Gazelle", "animal": "gazelle", "sound": "/g/", "sound_word": "goat", "picture_words": ["grapes", "goat", "girl", "goose", "gloves", "glasses"]}, {"letter": "H", "character": "Hilda Hippo", "animal": "hippo", "sound": "/h/", "sound_word": "hat", "picture_words": ["heart", "horse", "hat", "hands", "hamburger", "house"]}, {"letter": "I", "character": "Izzie Iguana", "animal": "iguana", "sound": "/i/", "sound_word": "igloo", "picture_words": ["igloo", "ink", "insect", "iguana", "instrument", "invitation"]}, {"letter": "J", "character": "Johnny Jackal", "animal": "jackal", "sound": "/j/", "sound_word": "jam", "picture_words": ["jam", "jacket", "jar", "jump", "jeans", "jellyfish"]}, {"letter": "K", "character": "Krissy the Kangaroo", "animal": "kangaroo", "sound": "/k/", "sound_word": "kite", "picture_words": ["koala", "king", "kite", "keys", "kangaroo", "kitten"]}, {"letter": "L", "character": "Lucky the Lion", "animal": "lion", "sound": "/l/", "sound_word": "lion", "picture_words": ["lemon", "lamb", "lion", "leaf", "lizard", "ladder"]}, {"letter": "M", "character": "Maya the Monkey", "animal": "monkey", "sound": "/m/", "sound_word": "moon", "picture_words": ["mug", "moon", "mouse", "monkey", "map", "mail"]}, {"letter": "N", "character": "Neville Newt", "animal": "newt", "sound": "/n/", "sound_word": "nest", "picture_words": ["nest", "necklace", "noodles", "nose", "narwhal", "notes"]}, {"letter": "O", "character": "Omnia Owl", "animal": "owl", "sound": "/o/", "sound_word": "octopus", "picture_words": ["October", "octopus", "octagon", "ostrich", "otter", "ox"]}, {"letter": "P", "character": "Peter Panda", "animal": "panda", "sound": "/p/", "sound_word": "pig", "picture_words": ["pig", "popcorn", "paint", "penguin", "pizza", "pumpkin"]}, {"letter": "Q", "character": "Quincy Quail", "animal": "quail", "sound": "/kw/", "sound_word": "queen", "picture_words": ["queen", "quiet", "quail", "question", "quilt", "quarter"]}, {"letter": "R", "character": "Ricky Rhino", "animal": "rhino", "sound": "/r/", "sound_word": "rabbit", "picture_words": ["rainbow", "rabbit", "rocket", "rose", "robot", "ring"]}, {"letter": "S", "character": "Suzie Snake", "animal": "snake", "sound": "/s/", "sound_word": "sock", "picture_words": ["sock", "sandwich", "superhero", "star", "snail", "strawberry"]}, {"letter": "T", "character": "Trixie Tiger", "animal": "tiger", "sound": "/t/", "sound_word": "tiger", "picture_words": ["train", "tree", "tiger", "truck", "table", "turtle"]}, {"letter": "U", "character": "Uggy the Unicorn", "animal": "unicorn", "sound": "/u/", "sound_word": "umbrella", "picture_words": ["under", "unwrap", "underwear", "unzip", "umbrella", "up"]}, {"letter": "V", "character": "Vicky Vulture", "animal": "vulture", "sound": "/v/", "sound_word": "van", "picture_words": ["vegetables", "volcano", "violin", "van", "vacuum", "vine"]}, {"letter": "W", "character": "Wally Walrus", "animal": "walrus", "sound": "/w/", "sound_word": "worm", "picture_words": ["whale", "watermelon", "walrus", "window", "worm", "watch"]}, {"letter": "X", "character": "Xena X-ray Fish", "animal": "X-ray fish", "sound": "/ks/", "sound_word": "fox", "picture_words": ["fox", "box", "ox", "axe", "six", "x-ray"]}, {"letter": "Y", "character": "Yasmine Yak", "animal": "yak", "sound": "/y/", "sound_word": "yak", "picture_words": ["yak", "young", "yogurt", "yolk", "yoyo", "yacht"]}, {"letter": "Z", "character": "Zoombie Zebra", "animal": "zebra", "sound": "/z/", "sound_word": "zebra", "picture_words": ["zigzag", "zero", "zip", "zebra", "zoo", "zookeeper"]}];document.querySelectorAll("[data-img]").forEach(e=>e.src=IMG[e.dataset.img]);</script>
 <script>
 const WA="201554340012",cols=["#ff4f9a","#19b8e8","#4cc35a","#ff9f1c","#9b5de5","#f15bb5","#00b4a0"];
 const bub=document.getElementById('bubble'),tuk=document.getElementById('tuk');
@@ -310,4 +342,31 @@ function want(n){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Hi
 function vid(id,t){const d=document.getElementById('dlg');document.getElementById('vf').src='https://drive.google.com/file/d/'+id+'/preview';d.showModal();say('Popcorn time!');d.onclose=()=>{document.getElementById('vf').src=''}}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.target.dataset.say)say(e.target.dataset.say)}),{threshold:.55});
 document.querySelectorAll('section[data-say]').forEach(s=>io.observe(s));
-</script></body></html>
+</script><script>(function(){
+const PAL=["","#ff5d8f","#ffb703","#ffe14d","#4cc35a","#19b8e8","#8e6bff","#b5651d","#ff8c42"];
+const N=720,D=window.CBN,col=D.col,pts=D.pts,nr=D.n;
+const wrap=document.getElementById('cwrap'),cc=document.getElementById('ccol'),cn=document.getElementById('cnum'),
+ pal=document.getElementById('cpal'),msg=document.getElementById('cmsg'),ctx=cc.getContext('2d'),nx=cn.getContext('2d');
+let map=null,cd=null,done=new Set(),sel=0,total=[0,0,0,0,0,0,0,0,0];
+for(let r=1;r<=nr;r++)total[col[r]]++;
+const left=()=>{const l=total.slice();done.forEach(r=>l[col[r]]--);return l};
+function drawPal(){const l=left();pal.innerHTML='';for(let c=1;c<=8;c++){const b=document.createElement('button');b.type='button';b.className='pc'+(sel===c?' on':'')+(l[c]===0?' fin':'');b.style.background=PAL[c];b.innerHTML='<b>'+c+'</b><small>'+l[c]+'</small>';b.setAttribute('aria-label','Colour '+c+', '+l[c]+' left');b.onclick=()=>{sel=c;drawPal();msg.textContent='Colour '+c+'. Find the shapes numbered '+c+'.';};pal.appendChild(b)}}
+function drawNums(){nx.clearRect(0,0,N,N);nx.textAlign='center';nx.textBaseline='middle';nx.lineJoin='round';
+for(let r=1;r<=nr;r++){if(done.has(r))continue;const p=pts[r],s=Math.max(13,Math.min(30,p[2]*1.5));nx.font='800 '+s+'px "Trebuchet MS",sans-serif';nx.lineWidth=4;nx.strokeStyle='#fff';nx.strokeText(col[r],p[0],p[1]);nx.fillStyle=PAL[col[r]]==="#ffe14d"?'#8a6d00':'#3b2a4a';nx.fillText(col[r],p[0],p[1])}}
+function fill(r){const c=PAL[col[r]],R=parseInt(c.slice(1,3),16),G=parseInt(c.slice(3,5),16),B=parseInt(c.slice(5,7),16),m=map.data,o=cd.data;
+for(let i=0;i<N*N;i++){if(m[i*4]===r){o[i*4]=R;o[i*4+1]=G;o[i*4+2]=B;o[i*4+3]=255}}ctx.putImageData(cd,0,0)}
+function reset(){done=new Set();cd=ctx.createImageData(N,N);ctx.clearRect(0,0,N,N);sel=0;drawPal();drawNums();msg.textContent='Pick a colour number to start.'}
+function tap(e){if(!map)return;const b=cn.getBoundingClientRect(),x=Math.floor((e.clientX-b.left)/b.width*N),y=Math.floor((e.clientY-b.top)/b.height*N);
+if(x<0||y<0||x>=N||y>=N)return;const r=map.data[(y*N+x)*4];if(!r||done.has(r))return;
+if(!sel){say('Pick a colour number first!');msg.textContent='Pick a colour number first.';return}
+if(col[r]!==sel){wrap.classList.remove('no');void wrap.offsetWidth;wrap.classList.add('no');msg.textContent='Not that one. Look for the number '+sel+'.';return}
+done.add(r);fill(r);drawNums();drawPal();const n=done.size;msg.textContent=n+' of '+nr+' shapes done.';
+if(n===nr){msg.textContent='You did it! 🎉';party('Hooray! You finished! Amazing colouring!');}else if(n%10===0){say(['Wow, lovely colours!','Keep going, artist!','Ooh, so pretty!','Nearly there!'][(n/10)%4|0])}}
+cn.addEventListener('pointerup',tap);
+document.getElementById('creset').onclick=reset;
+const im=document.getElementById('clines');im.src=IMG.cl;
+const mi=new Image();mi.onload=()=>{const t=document.createElement('canvas');t.width=t.height=N;const c=t.getContext('2d');c.drawImage(mi,0,0);map=c.getImageData(0,0,N,N);reset()};mi.src=IMG.cm;
+window.cbnTest=function(k){if(!map)return;let i=0;for(let r=1;r<=nr&&i<k;r++){if(!done.has(r)){done.add(r);fill(r);i++}}drawNums();drawPal();msg.textContent=done.size+' of '+nr+' shapes done.'};
+})();
+</script>
+</body></html>
