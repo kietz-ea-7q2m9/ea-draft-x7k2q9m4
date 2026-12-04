@@ -1,1 +1,182 @@
-<!doctype html><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=1-index.html"><a href="1-index.html">Open</a>
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>English Adventures with Teacher Kietz</title>
+<style>
+:root{--cream:#fff8e8;--pink:#ff4f9a;--blue:#19b8e8;--yellow:#ffd23f;--green:#4cc35a;--ink:#3b2a4a;--card:#fffdf6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--cream);background-image:radial-gradient(#ffe7b3 2px,transparent 2px);background-size:34px 34px;line-height:1.5}
+h1,h2,h3{font-family:"Comic Sans MS","Chalkboard SE","Trebuchet MS",sans-serif;margin:.2em 0}
+h2{font-size:clamp(1.7rem,5vw,2.4rem);color:var(--pink);text-align:center}
+.sub{text-align:center;max-width:620px;margin:0 auto 22px}
+nav{position:sticky;top:0;z-index:20;background:#fffdf6ee;backdrop-filter:blur(6px);display:flex;gap:6px;flex-wrap:wrap;justify-content:center;padding:8px;border-bottom:3px dashed var(--yellow)}
+nav a{text-decoration:none;color:var(--ink);font-weight:700;padding:6px 12px;border-radius:99px}
+nav a:hover{background:var(--yellow);transform:rotate(-3deg)}
+section{max-width:1040px;margin:0 auto;padding:40px 16px}
+.hero{text-align:center;padding-top:22px}
+.hero img.banner{width:100%;max-width:820px;border-radius:28px;border:5px solid #fff;box-shadow:0 8px 0 var(--blue),0 14px 30px #0002;cursor:pointer;transition:transform .3s}
+.hero img.banner:hover{transform:rotate(-1deg) scale(1.01)}
+.hero h1{font-size:clamp(2rem,7vw,3.4rem);color:var(--ink)}.hero h1 span{color:var(--pink)}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:1.05rem;padding:12px 24px;border-radius:99px;background:var(--green);color:#fff;text-decoration:none;box-shadow:0 5px 0 #2e8c3a;transition:.15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #2e8c3a}
+.btn.pink{background:var(--pink);box-shadow:0 5px 0 #c42d6f}.btn.blue{background:var(--blue);box-shadow:0 5px 0 #0e87ad}
+.letters{display:grid;grid-template-columns:repeat(auto-fill,minmax(46px,1fr));gap:8px;max-width:760px;margin:0 auto 20px}
+.letters button{font:800 1.35rem "Comic Sans MS",sans-serif;aspect-ratio:1;border:3px solid #fff;border-radius:14px;cursor:pointer;color:#fff;box-shadow:0 4px 0 #0003;transition:.15s}
+.letters button:hover{transform:scale(1.15) rotate(-6deg)}.letters button.on{outline:4px solid var(--ink);transform:scale(1.12)}
+.stage{display:grid;grid-template-columns:1fr;gap:16px;background:var(--card);border:4px solid #fff;border-radius:28px;padding:16px;box-shadow:0 8px 24px #0002;max-width:820px;margin:auto}
+@media(min-width:700px){.stage{grid-template-columns:340px 1fr;align-items:center}}
+.stage img{width:100%;border-radius:20px;aspect-ratio:1;object-fit:cover;animation:pop .5s}
+@keyframes pop{from{transform:scale(.8) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+.chip{display:inline-block;margin:4px;padding:6px 14px;border-radius:99px;background:var(--yellow);font-weight:700;border:0;cursor:pointer;font-size:1rem;color:var(--ink)}
+.chip:hover{background:var(--pink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:4px solid #fff;border-radius:24px;padding:18px;box-shadow:0 6px 0 #0001,0 10px 24px #0001;transition:.2s;position:relative}
+.card:hover{transform:translateY(-5px) rotate(-.8deg)}
+.card .em{font-size:2.4rem}.tag{display:inline-block;font-size:.78rem;font-weight:800;padding:2px 10px;border-radius:99px;background:var(--blue);color:#fff}
+.tag.soon{background:var(--yellow);color:var(--ink)}
+.slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;max-width:820px;margin:auto}
+.slot{background:var(--card);border:4px solid #fff;border-radius:20px;text-align:center;padding:14px;cursor:pointer;box-shadow:0 5px 0 #0001;font:inherit;color:var(--ink)}
+.slot:hover,.slot.sel{background:var(--blue);color:#fff;transform:rotate(2deg)}
+.slot b{display:block;font-size:1.15rem}
+.note{font-size:.88rem;text-align:center;opacity:.8;margin-top:12px}
+.videos .vid{cursor:pointer;text-align:center}
+.vid img{width:100%;border-radius:16px;aspect-ratio:16/9;object-fit:cover}
+.vid .play{font-size:2.6rem}
+dialog{border:6px solid #fff;border-radius:24px;padding:0;max-width:min(900px,94vw);width:100%;background:#000}
+dialog iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+dialog form{text-align:right;background:var(--cream);padding:6px 10px}
+.about{display:grid;gap:20px;align-items:center;grid-template-columns:1fr}
+@media(min-width:700px){.about{grid-template-columns:200px 1fr}}
+.about img{width:200px;height:200px;margin:auto;border-radius:50%;border:6px solid var(--pink);animation:bob 3s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.copy{margin-top:6px}
+footer{text-align:center;padding:30px 16px 110px;background:var(--blue);color:#fff;border-radius:40px 40px 0 0;margin-top:30px}
+footer a{color:#fff;font-weight:800}
+#tuk{position:fixed;right:14px;bottom:14px;z-index:30;display:flex;align-items:flex-end;gap:8px;flex-direction:row-reverse}
+#tuk img{width:78px;height:78px;border-radius:50%;border:4px solid #fff;box-shadow:0 5px 14px #0004;cursor:pointer;animation:bob 2.6s ease-in-out infinite}
+#tuk.wig img{animation:wig .6s}
+@keyframes wig{20%{transform:rotate(-20deg) scale(1.2)}50%{transform:rotate(18deg) scale(1.25)}80%{transform:rotate(-8deg)}}
+#bubble{background:#fff;border:3px solid var(--pink);border-radius:18px 18px 4px 18px;padding:8px 12px;max-width:190px;font-weight:700;font-size:.9rem;box-shadow:0 4px 12px #0003;transition:.3s}
+.conf{position:fixed;top:-20px;font-size:1.6rem;z-index:50;pointer-events:none;animation:fall 1.8s linear forwards}
+@keyframes fall{to{transform:translateY(105vh) rotate(540deg);opacity:.6}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body>
+<nav><a href="#hero">Home</a><a href="#hello">Watch</a><a href="#letters">Play</a><a href="#classes">Classes</a><a href="#shop">Shop</a><a href="#watch">Videos</a><a href="#book">Book</a><a href="#about">About</a></nav>
+
+<section class="hero" id="hero" data-say="Hi hi hi! I'm Tuk-Tuk! Click a letter and see what happens!">
+<h1>English <span>Adventures</span></h1>
+<p>Learn English with <b>Teacher Kietz</b> and her puppet pal <b>Tuk-Tuk</b>. Live classes on Zoom, story books, videos and play!</p>
+<img class="banner" data-img="hero" alt="Teacher Kietz and Tuk-Tuk say: let's make English an adventure" onclick="party('Wheee! Adventure time!')">
+<p style="margin-top:22px"><a class="btn" href="#book">Book a class</a> <a class="btn pink" href="#letters">Play with letters</a></p>
+</section>
+
+<section id="hello" data-say="Press play! That's our song! I'm in it. Obviously."><h2>Say hello!</h2><p class="sub">Watch the English Adventures intro song with Teacher Kietz and Tuk-Tuk.</p>
+<div class="card" style="max-width:820px;margin:auto;padding:10px"><iframe src="https://drive.google.com/file/d/1TAwFnidty_u1j6C22b0xnqllG8Ygna3v/preview" allow="autoplay;fullscreen" allowfullscreen title="English Adventures intro song video" style="width:100%;aspect-ratio:16/9;border:0;border-radius:16px;display:block"></iframe></div></section>
+
+<section id="letters" data-say="Tap any letter! I'll say the animal's name too. Try the word buttons!">
+<h2>Pick a letter, meet an animal</h2>
+<p class="sub">Each letter has a friend from Teacher Kietz's A to Z stories. Tap to meet them, then tap the words to hear them.</p>
+<div class="letters" id="lgrid"></div>
+<div class="stage" id="stage"><img id="simg" data-img="A" alt=""><div>
+<h3 id="sname"></h3><p id="ssound"></p><p>Words to try:</p><div id="swords"></div>
+<button class="btn blue" id="sbtn" type="button">🔊 Say it!</button></div></div>
+</section>
+
+<section id="classes" data-say="Live classes on Zoom! I join every lesson. Mostly. Okay, sometimes.">
+<h2>Live classes on Zoom</h2>
+<p class="sub">Friendly, play-based lessons with real British English. Small groups or one-to-one.</p>
+<div class="grid">
+<div class="card"><div class="em">🐣</div><h3>Little Learners</h3><p>Phonics, letter sounds, stories and songs with Tuk-Tuk for young children just starting English.</p></div>
+<div class="card"><div class="em">📚</div><h3>Primary English</h3><p>Reading, writing, speaking and grammar for school-age children, with a homework sheet after each lesson.</p></div>
+<div class="card"><div class="em">💬</div><h3>Teens and adults</h3><p>Speaking-focused groups from A1 to C2: current affairs, studying and daily life.</p></div>
+<div class="card"><div class="em">🎓</div><h3>Exam and diploma prep <span class="tag soon">to confirm</span></h3><p>Support for older students preparing for school diploma and SAT-style English.</p></div>
+</div>
+</section>
+
+<section id="shop" data-say="Books and courses! Ooh, that colouring book is my favourite.">
+<h2>The Adventure Shop</h2>
+<p class="sub">Digital books and courses, made by Teacher Kietz. Tap "I want this" to message her on WhatsApp, pay, and get your files.</p>
+<div class="grid">
+<div class="card"><div class="em">📖</div><h3>ABC Animal Adventures</h3><p>A watercolour picture book: 26 animal friends, one for every letter.</p><span class="tag">PDF book</span><p><button class="btn pink" type="button" onclick="want('ABC Animal Adventures picture book')">I want this</button></p></div>
+<div class="card"><div class="em">🎒</div><h3>Alphabet Adventures course</h3><p>The all-in-one A to Z course for students and teachers: stories, phonics, activities and a pictionary.</p><span class="tag">PDF course</span><p><button class="btn pink" type="button" onclick="want('Alphabet Adventures A to Z course')">I want this</button></p></div>
+<div class="card"><div class="em">🖍️</div><h3>A to Z Colouring Book</h3><p>26 colouring pages to match the stories.</p><span class="tag">Printable PDF</span><p><button class="btn pink" type="button" onclick="want('A to Z Colouring Book')">I want this</button></p></div>
+<div class="card"><div class="em">🎬</div><h3>Story videos and letter slides</h3><p>26 bouncing-ball story videos and a teaching deck for every letter.</p><span class="tag soon">coming soon</span><p><button class="btn pink" type="button" onclick="want('A to Z story videos and slides')">Tell me when</button></p></div>
+</div>
+<p class="note">Prices: shared on WhatsApp (to be added). Payment is by transfer; Teacher Kietz sends your files by hand once it arrives.</p>
+</section>
+
+<section id="watch" class="videos" data-say="Watch me! Well, watch us. Mostly me.">
+<h2>Watch and listen</h2>
+<p class="sub">A little taste of the adventure.</p>
+<div class="grid">
+<div class="card vid" onclick="vid('1TAwFnidty_u1j6C22b0xnqllG8Ygna3v','The English Adventures song')"><img data-img="hero" alt=""><div class="play">▶️</div><h3>The English Adventures song</h3></div>
+<div class="card vid" onclick="vid('1z2yVjv6QliFQiH-2OXj3FFLeQSjAiHOn','Taster reel')"><img data-img="H" alt=""><div class="play">▶️</div><h3>Taster reel (52 seconds)</h3></div>
+<div class="card vid" onclick="vid('1-LdiBSuRlV_0-s3OLib_-mNNwGFcgwDq','Story A sample')"><img data-img="A" alt=""><div class="play">▶️</div><h3>Story A sample: Ali Alligator</h3></div>
+</div>
+
+<dialog id="dlg"><form method="dialog"><button class="btn pink" style="padding:4px 14px">Close ✖</button></form><iframe id="vf" allow="autoplay;fullscreen" title="video"></iframe></dialog>
+</section>
+
+<section id="book" data-say="Pick a time and I'll tell Teacher Kietz. Don't be shy!">
+<h2>Book a class</h2>
+<p class="sub">Usually open times, Cairo time (Africa/Cairo). Tap one, then send your request on WhatsApp. Teacher Kietz confirms the time with you.</p>
+<div class="slots" id="slots"></div>
+<p style="text-align:center;margin-top:20px"><a class="btn" id="bookbtn" target="_blank" rel="noopener" href="#">Send my request on WhatsApp</a></p>
+<p class="note">Times are a guide, not a promise. A booking is only confirmed when Teacher Kietz replies.</p>
+</section>
+
+<section id="pay" data-say="Paying is easy. Transfer, then send a screenshot!">
+<h2>How to pay</h2>
+<div class="pay">
+<div class="card"><h3>💸 InstaPay</h3><p>Pay to <b>kietz@instapay</b></p><p><a class="btn blue" href="https://ipn.eg/S/kietz/instapay/9A0rSe" target="_blank" rel="noopener">Pay with InstaPay</a></p></div>
+<div class="card"><h3>🅿️ PayPal</h3><p>For payments from abroad. Details sent on WhatsApp.</p></div>
+<div class="card"><h3>🏦 Bank transfer</h3><p>Egyptian bank transfer. Details shared once you book or buy.</p></div>
+</div>
+<p class="note">After you pay, send a screenshot on WhatsApp. Teacher Kietz sends your files or confirms your class.</p>
+</section>
+
+<section id="about" data-say="That's my best friend, Teacher Kietz. She's the funny one. I'm the talented one.">
+<h2>About Teacher Kietz</h2>
+<div class="about"><img data-img="teacher" alt="Teacher Kietz with pink headphones" onclick="party('Teacher Kietz says hi!')">
+<div><p>Hi, I'm Teacher Kietz, also known as K, Korea-Japan, Kitty and Kat. I have taught English for over eight years, in Egypt and South Africa, to children, teens and adults.</p>
+<p>I believe learning English should feel like an adventure: stories, songs, silly voices and lots of laughing. My puppet friend Tuk-Tuk helps, sort of.</p>
+<p><small>Draft text, written from Teacher Kietz's CV. To check.</small></p></div></div>
+</section>
+
+<footer><h2 style="color:#fff">Let's chat!</h2>
+<p><a href="https://wa.me/201554340012" target="_blank" rel="noopener">WhatsApp</a> ·
+<a href="https://www.facebook.com/EnglishAdventureswithteacherQurria" target="_blank" rel="noopener">Facebook</a> ·
+<a href="https://www.instagram.com/english_adventure1/" target="_blank" rel="noopener">Instagram @english_adventure1</a></p>
+<p>© English Adventures · Teacher Kietz</p></footer>
+
+<div id="tuk"><img data-img="tuktuk" alt="Tuk-Tuk the puppet. Tap me!"><div id="bubble">Hi! I'm Tuk-Tuk. Tap me!</div></div>
+<script src="a0.js"></script><script src="a1.js"></script><script src="a2.js"></script><script>const LETTERS=[{"letter": "A", "character": "Ali Alligator", "animal": "alligator", "sound": "/a/", "sound_word": "apple", "picture_words": ["apple", "alligator", "ant", "anchor", "astronaut", "ambulance"]}, {"letter": "B", "character": "Bianca Bear", "animal": "bear", "sound": "/b/", "sound_word": "bat", "picture_words": ["bat", "banana", "bed", "bee", "book", "bird"]}, {"letter": "C", "character": "Casey Cat", "animal": "cat", "sound": "/k/", "sound_word": "cat", "picture_words": ["crab", "cow", "cat", "car", "caterpillar", "cupcake"]}, {"letter": "D", "character": "Danny Donkey", "animal": "donkey", "sound": "/d/", "sound_word": "dog", "picture_words": ["dog", "dinosaur", "donut", "dress", "door", "doll"]}, {"letter": "E", "character": "Ellie Elephant", "animal": "elephant", "sound": "/e/", "sound_word": "egg", "picture_words": ["egg", "elephant", "elevator", "elf", "envelope", "elbow"]}, {"letter": "F", "character": "Freddy Fish", "animal": "fish", "sound": "/f/", "sound_word": "fish", "picture_words": ["fish", "frog", "fork", "feather", "flower", "firefighter"]}, {"letter": "G", "character": "Ginny Gazelle", "animal": "gazelle", "sound": "/g/", "sound_word": "goat", "picture_words": ["grapes", "goat", "girl", "goose", "gloves", "glasses"]}, {"letter": "H", "character": "Hilda Hippo", "animal": "hippo", "sound": "/h/", "sound_word": "hat", "picture_words": ["heart", "horse", "hat", "hands", "hamburger", "house"]}, {"letter": "I", "character": "Izzie Iguana", "animal": "iguana", "sound": "/i/", "sound_word": "igloo", "picture_words": ["igloo", "ink", "insect", "iguana", "instrument", "invitation"]}, {"letter": "J", "character": "Johnny Jackal", "animal": "jackal", "sound": "/j/", "sound_word": "jam", "picture_words": ["jam", "jacket", "jar", "jump", "jeans", "jellyfish"]}, {"letter": "K", "character": "Krissy the Kangaroo", "animal": "kangaroo", "sound": "/k/", "sound_word": "kite", "picture_words": ["koala", "king", "kite", "keys", "kangaroo", "kitten"]}, {"letter": "L", "character": "Lucky the Lion", "animal": "lion", "sound": "/l/", "sound_word": "lion", "picture_words": ["lemon", "lamb", "lion", "leaf", "lizard", "ladder"]}, {"letter": "M", "character": "Maya the Monkey", "animal": "monkey", "sound": "/m/", "sound_word": "moon", "picture_words": ["mug", "moon", "mouse", "monkey", "map", "mail"]}, {"letter": "N", "character": "Neville Newt", "animal": "newt", "sound": "/n/", "sound_word": "nest", "picture_words": ["nest", "necklace", "noodles", "nose", "narwhal", "notes"]}, {"letter": "O", "character": "Omnia Owl", "animal": "owl", "sound": "/o/", "sound_word": "octopus", "picture_words": ["October", "octopus", "octagon", "ostrich", "otter", "ox"]}, {"letter": "P", "character": "Peter Panda", "animal": "panda", "sound": "/p/", "sound_word": "pig", "picture_words": ["pig", "popcorn", "paint", "penguin", "pizza", "pumpkin"]}, {"letter": "Q", "character": "Quincy Quail", "animal": "quail", "sound": "/kw/", "sound_word": "queen", "picture_words": ["queen", "quiet", "quail", "question", "quilt", "quarter"]}, {"letter": "R", "character": "Ricky Rhino", "animal": "rhino", "sound": "/r/", "sound_word": "rabbit", "picture_words": ["rainbow", "rabbit", "rocket", "rose", "robot", "ring"]}, {"letter": "S", "character": "Suzie Snake", "animal": "snake", "sound": "/s/", "sound_word": "sock", "picture_words": ["sock", "sandwich", "superhero", "star", "snail", "strawberry"]}, {"letter": "T", "character": "Trixie Tiger", "animal": "tiger", "sound": "/t/", "sound_word": "tiger", "picture_words": ["train", "tree", "tiger", "truck", "table", "turtle"]}, {"letter": "U", "character": "Uggy the Unicorn", "animal": "unicorn", "sound": "/u/", "sound_word": "umbrella", "picture_words": ["under", "unwrap", "underwear", "unzip", "umbrella", "up"]}, {"letter": "V", "character": "Vicky Vulture", "animal": "vulture", "sound": "/v/", "sound_word": "van", "picture_words": ["vegetables", "volcano", "violin", "van", "vacuum", "vine"]}, {"letter": "W", "character": "Wally Walrus", "animal": "walrus", "sound": "/w/", "sound_word": "worm", "picture_words": ["whale", "watermelon", "walrus", "window", "worm", "watch"]}, {"letter": "X", "character": "Xena X-ray Fish", "animal": "X-ray fish", "sound": "/ks/", "sound_word": "fox", "picture_words": ["fox", "box", "ox", "axe", "six", "x-ray"]}, {"letter": "Y", "character": "Yasmine Yak", "animal": "yak", "sound": "/y/", "sound_word": "yak", "picture_words": ["yak", "young", "yogurt", "yolk", "yoyo", "yacht"]}, {"letter": "Z", "character": "Zoombie Zebra", "animal": "zebra", "sound": "/z/", "sound_word": "zebra", "picture_words": ["zigzag", "zero", "zip", "zebra", "zoo", "zookeeper"]}];document.querySelectorAll("[data-img]").forEach(e=>e.src=IMG[e.dataset.img]);</script>
+<script>
+const WA="201554340012",cols=["#ff4f9a","#19b8e8","#4cc35a","#ff9f1c","#9b5de5","#f15bb5","#00b4a0"];
+const bub=document.getElementById('bubble'),tuk=document.getElementById('tuk');
+const lines=["Boing!","Tickle tickle! Hehe!","I'm a puppet, not a toy!","Ooh, shiny!","Have you said your ABCs today?","Teacher Kietz is the boss. Don't tell her I said that.","Tuk-Tuk loves bananas!"];
+function say(t){bub.textContent=t;tuk.classList.remove('wig');void tuk.offsetWidth;tuk.classList.add('wig')}
+tuk.querySelector('img').onclick=()=>{say(lines[Math.random()*lines.length|0]);party()};
+function party(t){if(t)say(t);const e=["⭐","🎉","🌈","🦄","🐯","✨","🍎","🎈"];for(let i=0;i<26;i++){const s=document.createElement('span');s.className='conf';s.textContent=e[i%e.length];s.style.left=Math.random()*100+'vw';s.style.animationDelay=Math.random()*.6+'s';document.body.appendChild(s);setTimeout(()=>s.remove(),2800)}}
+function speak(t){try{if(!window.speechSynthesis)return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='en-GB';u.rate=.8;u.pitch=1.2;speechSynthesis.speak(u)}catch(e){}}
+let cur=0;
+const g=document.getElementById('lgrid');
+LETTERS.forEach((L,i)=>{const b=document.createElement('button');b.textContent=L.letter;b.style.background=cols[i%cols.length];b.setAttribute('aria-label','Letter '+L.letter);b.onclick=()=>show(i,true);g.appendChild(b)});
+function show(i,fx){cur=i;const L=LETTERS[i];[...g.children].forEach((b,k)=>b.classList.toggle('on',k===i));
+const im=document.getElementById('simg');im.style.animation='none';void im.offsetWidth;im.style.animation='';im.src=IMG[L.letter];im.alt=L.character+' the '+L.animal;
+document.getElementById('sname').textContent=L.letter+' is for '+L.character;
+document.getElementById('ssound').textContent='Sound: '+L.sound+' as in '+L.sound_word;
+const w=document.getElementById('swords');w.innerHTML='';L.picture_words.forEach(x=>{const c=document.createElement('button');c.type='button';c.className='chip';c.textContent=x;c.onclick=()=>{speak(x);say(x+'! Yes!')};w.appendChild(c)});
+if(fx){say(L.character+' says hello!');speak(L.letter+'. '+L.character);if(i%5==4)party()}}
+document.getElementById('sbtn').onclick=()=>{const L=LETTERS[cur];speak(L.letter+' is for '+L.character);say('Say it with me! '+L.sound_word+'!')};
+show(0,false);
+const slots=[["Sunday","7:00 to 9:00 pm"],["Tuesday","7:00 to 9:00 pm"],["Wednesday","7:00 to 9:00 pm"],["Friday","4:00 to 8:00 pm"],["Saturday","5:30 to 8:30 pm"]];
+let pick=null;const sl=document.getElementById('slots');
+slots.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='slot';b.innerHTML='<b>'+s[0]+'</b>'+s[1]+'<br><small>Cairo time</small>';b.onclick=()=>{pick=s;[...sl.children].forEach((x,k)=>x.classList.toggle('sel',k===i));upd();say(s[0]+'! Good choice!')};sl.appendChild(b)});
+function upd(){const t=pick?'Hi Teacher Kietz! I would like to book an English Adventures class around '+pick[0]+' '+pick[1]+' (Cairo time).':'Hi Teacher Kietz! I would like to book an English Adventures class.';document.getElementById('bookbtn').href='https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
+upd();
+function want(n){window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Hi Teacher Kietz! I would like to buy: '+n+'.'),'_blank');party('Yay! Shopping!')}
+function vid(id,t){const d=document.getElementById('dlg');document.getElementById('vf').src='https://drive.google.com/file/d/'+id+'/preview';d.showModal();say('Popcorn time!');d.onclose=()=>{document.getElementById('vf').src=''}}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.target.dataset.say)say(e.target.dataset.say)}),{threshold:.55});
+document.querySelectorAll('section[data-say]').forEach(s=>io.observe(s));
+</script></body></html>
